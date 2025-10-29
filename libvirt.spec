@@ -111,6 +111,7 @@
 %ifnarch %{arches_numactl}
     %define with_numactl 0
 %endif
+%define with_storage_zfs 1
 %ifnarch %{arches_zfs}
     %define with_storage_zfs 0
 %endif
